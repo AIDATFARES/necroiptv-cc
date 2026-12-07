@@ -1,0 +1,118 @@
+/**
+ * Supported devices.
+ * Necro IPTV plays inside player apps: a device is listed as supported when a
+ * compatible player is available for it. `supported: false` hides it site-wide.
+ */
+export const devices = [
+  {
+    slug: 'firestick',
+    name: 'Amazon Fire TV & Firestick',
+    short: 'Firestick',
+    seoName: 'Firestick & Fire TV',
+    group: 'tv',
+    icon: 'stick',
+    store: 'Amazon Appstore',
+    summary: 'Plug the stick into a free HDMI port, install a player from the Amazon Appstore and type your [Xtream or M3U login](/support/getting-started/#what-you-receive). The easiest upgrade for a TV that is not smart.',
+    supported: true,
+  },
+  {
+    slug: 'android-tv',
+    name: 'Android TV & Google TV',
+    short: 'Android TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'Google Play Store',
+    summary: 'Sony, TCL, Hisense, Philips, Chromecast with Google TV and NVIDIA Shield all download players from Google Play, just as [Android phones](/installation/android/) do.',
+    supported: true,
+  },
+  {
+    slug: 'samsung-tv',
+    name: 'Samsung Smart TV',
+    short: 'Samsung TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'Samsung Apps (Smart Hub)',
+    summary: 'Most Tizen sets need no extra hardware: choose a player in Samsung Apps and sign in. [LG TVs](/installation/lg-tv/) follow nearly the same route.',
+    supported: true,
+  },
+  {
+    slug: 'lg-tv',
+    name: 'LG Smart TV',
+    short: 'LG TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'LG Content Store',
+    summary: 'webOS sets get a player from the LG Content Store and play Necro IPTV without any box, much like [Samsung TVs](/installation/samsung-tv/).',
+    supported: true,
+  },
+  {
+    slug: 'apple-tv',
+    name: 'Apple TV',
+    short: 'Apple TV',
+    group: 'tv',
+    icon: 'box',
+    store: 'App Store',
+    summary: 'Good tvOS players and the Siri Remote make a neat living-room setup, and many of those apps also run on [iPhone and iPad](/installation/iphone/).',
+    supported: true,
+  },
+  {
+    slug: 'mag',
+    name: 'MAG set-top boxes',
+    short: 'MAG box',
+    seoName: 'MAG Box',
+    group: 'tv',
+    icon: 'box',
+    store: null,
+    summary: 'No app to download: send us the MAC address on the box label, then type the portal URL into the settings. The [login help](/support/getting-started/#what-you-receive) explains portals.',
+    supported: true,
+  },
+  {
+    slug: 'iphone',
+    name: 'iPhone & iPad',
+    short: 'iPhone & iPad',
+    group: 'mobile',
+    icon: 'phone',
+    store: 'App Store',
+    summary: 'Carry live TV in your pocket on iOS and iPadOS, then move it to the big screen via [Apple TV](/installation/apple-tv/) or AirPlay at home.',
+    supported: true,
+  },
+  {
+    slug: 'android',
+    name: 'Android phones & tablets',
+    short: 'Android mobile',
+    seoName: 'Android Phone & Tablet',
+    group: 'mobile',
+    icon: 'tablet',
+    store: 'Google Play Store',
+    summary: 'Galaxy, Pixel, Xiaomi and other Android devices use the same players as [Android TV](/installation/android-tv/), so one login works on both.',
+    supported: true,
+  },
+  {
+    slug: 'windows',
+    name: 'Windows PC',
+    short: 'Windows',
+    group: 'computer',
+    icon: 'laptop',
+    store: 'Microsoft Store',
+    summary: 'Watch at your desk with a Microsoft Store player, or open your [M3U playlist](/support/getting-started/#what-you-receive) in a desktop player such as VLC.',
+    supported: true,
+  },
+  {
+    slug: 'mac',
+    name: 'Mac',
+    short: 'Mac',
+    group: 'computer',
+    icon: 'laptop',
+    store: 'Mac App Store',
+    summary: 'On a MacBook or iMac, use a Mac App Store player or VLC, the same way as on [Windows](/installation/windows/).',
+    supported: true,
+  },
+];
+
+export const deviceGroups = [
+  { id: 'tv', label: 'TVs, sticks and set-top boxes' },
+  { id: 'mobile', label: 'Phones and tablets' },
+  { id: 'computer', label: 'Computers' },
+];
+
+export const supportedDevices = () => devices.filter((d) => d.supported);
